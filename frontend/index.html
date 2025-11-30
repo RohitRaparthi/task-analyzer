@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Smart Task Analyzer</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="header">
+    <h1>Smart Task Analyzer</h1>
+    <p>Prioritize work intelligently using urgency, importance, effort & dependencies</p>
+</div>
+
+<div class="container">
+
+    <div class="left-panel">
+
+        <h2>Add Task</h2>
+
+        <div class="task-form">
+            <input id="title" placeholder="Task Title">
+            <input id="due" type="date" placeholder="Due Date">
+            <input id="hours" type="number" placeholder="Estimated Hours" min="1">
+            <input id="importance" type="number" placeholder="Importance (1–10)" min="1" max="10">
+            <input id="deps" placeholder="Dependencies (comma separated IDs)">
+
+            <button class="add-btn" onclick="addTask()">Add Task</button>
+        </div>
+
+        <h2>Tasks List</h2>
+        <div id="taskList" class="task-list"></div>
+
+        <h2>Or Paste JSON</h2>
+        <textarea id="taskInput" placeholder='Paste JSON array of tasks here'></textarea>
+
+        <h2>Sorting Strategy</h2>
+        <select id="strategy">
+            <option>Smart Balance</option>
+            <option>Fastest Wins</option>
+            <option>High Impact</option>
+            <option>Deadline Driven</option>
+        </select>
+
+        <button class="analyze-btn" onclick="analyzeTasks()">Analyze Tasks</button>
+
+        <p id="statusMessage"></p>
+    </div>
+
+    <div class="right-panel">
+        <h2>Analysis Results</h2>
+        <div id="results"></div>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

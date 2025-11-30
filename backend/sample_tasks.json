@@ -1,0 +1,18 @@
+[
+  {
+    "id": "t1",
+    "title": "Fix bug",
+    "due_date": "2025-12-01",
+    "estimated_hours": 3,
+    "importance": 7,
+    "dependencies": []
+  },
+  {
+    "id": "t2",
+    "title": "Write docs",
+    "due_date": "2025-11-30",
+    "estimated_hours": 1,
+    "importance": 5,
+    "dependencies": ["t1"]
+  }
+]
