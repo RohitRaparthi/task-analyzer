@@ -200,3 +200,9 @@ python -m unittest tests.py
 - Machine learning–based dynamic weighting  
 
 ---
+
+## 👨‍💻 Author
+
+**Rohit Raparthi**  
+📧 [rohit.raparthi2003@gmail.com](mailto:rohit.raparthi2003@gmail.com)  
+💼 [LinkedIn](https://www.linkedin.com/in/rohit-raparthi/) / [GitHub](https://github.com/RohitRaparthi/)
